@@ -1,0 +1,26 @@
+# secrets
+.env
+key.env
+backend/key.env
+
+# database / local data
+*.db
+*.sqlite
+*.sqlite3
+
+# audio uploads (voice input files, don't commit real recordings)
+*.mp3
+*.wav
+*.m4a
+_temp_*
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+*.egg-info/
+
+# streamlit
+.streamlit/secrets.toml
